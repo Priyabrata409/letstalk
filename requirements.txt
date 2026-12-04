@@ -1,0 +1,9 @@
+numpy==2.4.6
+pyobjc-core==13.1
+pyobjc-framework-AVFoundation==13.1
+pyobjc-framework-Cocoa==13.1
+pyobjc-framework-CoreAudio==13.1
+pyobjc-framework-CoreMedia==13.1
+pyobjc-framework-Quartz==13.1
+rumps==0.4.0
+sounddevice==0.5.6
